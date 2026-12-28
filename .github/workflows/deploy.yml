@@ -112,7 +112,7 @@ jobs:
             tail -c 60000 plan.txt
             echo '```'
           } > comment.md
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         if: always() && steps.plan.outcome != 'skipped'
         with:
           header: tofu-plan
